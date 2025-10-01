@@ -1,0 +1,34 @@
+desafio-programacao/
+├── index.html
+├── style.css
+├── script.js
+├── desafios/
+│   ├── dia01.html
+│   ├── dia02.html
+│   ├── ...
+│   └── dia30.html
+├── python/
+│   ├── dia01.py
+│   ├── dia02.py
+│   └── ...
+└── README.md
+<!-- dia03.html -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Desafio Dia 3</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <h1>Desafio: Mudar Cor de Fundo</h1>
+  <button onclick="mudarCor()">Clique para mudar a cor</button>
+
+  <script>
+    function mudarCor() {
+      const cores = ["#f4f4f4", "#ffcc00", "#ccffcc", "#ccccff"];
+      document.body.style.backgroundColor = cores[Math.floor(Math.random() * cores.length)];
+    }
+  </script>
+</body>
+</html>
